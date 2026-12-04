@@ -10,7 +10,7 @@ The CRIPT Dashboard Portal provides centralized access to semester-specific inte
 - Fall 2026
 
 ## Technologies
-- HTML, CSS, and JavaScript
+- HTML
 - Tableau Public
 - GitHub Pages
 
